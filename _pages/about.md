@@ -27,7 +27,7 @@ Serves as principal investigator for multiple national and ministerial projects,
 # 🔥 News
 - *2026.12*: &nbsp;🎉 Two papers accepted by AAAI 2027.
 - *2026.11*: &nbsp;🎉 One paper accepted by TPAMI.
-- *2026.11*: &nbsp;🎉 One paper accepted by RA-L, to be presented at ICRA 2027.
+- *2026.10*: &nbsp;🎉 One paper accepted by RA-L, to be presented at ICRA 2027.
 - *2026.09*: &nbsp;🎉 Three papers accepted by NeurIPS 2026 (including 1 spotlight). 
 - *2026.08*: &nbsp;🎉 One paper accepted by TPAMI.
 - *2026.07*: &nbsp;🎉 One paper accepted by The Innovation.
