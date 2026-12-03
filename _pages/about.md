@@ -166,9 +166,9 @@ Serves as principal investigator for multiple national and ministerial projects,
 
 [2] Ye Yuan, Kehan Chen, Xinqiang Yu, Wentao Xu, Heng Wang, Libo Huang, Chuanguang Yang, Yan Huang, Jiawei He, Zhulin An. DA-Nav: Direction-Aware City-Scale Vision-Language Navigation. IEEE Robotics and Automation Letters. 2026(11):12. (SCI Q1 IF:5.3) 
 
-[3] Weilun Feng, Chuanguang Yang*, Haotong Qin, Yuqi Li, Mingqiang Wu, Guoxin Fan, Xiangqi Li, **Zhulin An**, Libo Huang, Boyu Diao, Renshuai Tao, Fuzhen Zhuang, Michele Magno, Yongjun Xu, Zhigang Zeng, Tingwen Huang, Yingli Tian. S^2Q-VDiT+: Accurate Quantized Video Diffusion Transformer with Multi-Resolution Sampling and Structural Distillation. IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI). 2026(48):11. (Accepted, CCF-A)
+[3] Weilun Feng, Chuanguang Yang*, Haotong Qin, Yuqi Li, Mingqiang Wu, Guoxin Fan, Xiangqi Li, **Zhulin An**, Libo Huang, Boyu Diao, Renshuai Tao, Fuzhen Zhuang, Michele Magno, Yongjun Xu, Zhigang Zeng, Tingwen Huang, Yingli Tian. S^2Q-VDiT+: Accurate Quantized Video Diffusion Transformer with Multi-Resolution Sampling and Structural Distillation. IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI). 2026(48):11. (CCF-A, SCI Q1 IF:20.4)
 
-[4] Weilun Feng, Chuanguang Yang, Haotong Qin, Yuqi Li, Xiangqi Li, **Zhulin An\***, Libo Huang, Boyu Diao, Fuzhen Zhuang, Michele Magno, Yongjun Xu, Yingli Tian, Tingwen Huang. MPQ-DMv2: Flexible Residual Mixed Precision Quantization for Low-Bit Diffusion Models With Temporal Distillation. IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI). 2026(48):10. (Accepted, CCF-A)
+[4] Weilun Feng, Chuanguang Yang, Haotong Qin, Yuqi Li, Xiangqi Li, **Zhulin An\***, Libo Huang, Boyu Diao, Fuzhen Zhuang, Michele Magno, Yongjun Xu, Yingli Tian, Tingwen Huang. MPQ-DMv2: Flexible Residual Mixed Precision Quantization for Low-Bit Diffusion Models With Temporal Distillation. IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI). 2026(48):10. (CCF-A, SCI Q1 IF:20.4)
 
 [5] Yongjun Xu#, Zezhi Shao#, Xin Liu#, Yuquan Li#, **Zhulin An#**, et al. AI for science: Progress, challenges, and perspectives. The Innovation 7:101530, 2026.
 
